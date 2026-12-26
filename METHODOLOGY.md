@@ -6,6 +6,8 @@
 
 `budget-tiers.csv` groups total campaign budgets into five stages, from a market test to an authority campaign. Channel mixes are typical, not fixed.
 
+`fintech-budget-stages.csv` gives total campaign budgets for fintech and payment companies. The figures are CryptoTrafficMarket's fixed package prices in USD (Trial, Quick Start, Standard, Growth and Pro), matched to the campaign stage each package is used for. `fintech-company-types.csv` lists the channels that usually work first for each type of fintech company. It describes a typical starting mix, not a fixed plan.
+
 ## How the ranges were set
 
 <!-- TODO before publishing: replace this paragraph with real figures -->
