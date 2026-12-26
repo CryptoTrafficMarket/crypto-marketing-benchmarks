@@ -1,6 +1,6 @@
 # Crypto Marketing Cost Benchmarks
 
-Open reference data on what crypto and Web3 marketing channels cost: PR, KOLs, paid traffic, listings, community growth, forums, SEO/GEO and outreach. Available as CSV and JSON.
+Open reference data on what crypto and Web3 marketing channels cost: PR, KOLs, paid traffic, listings, community growth, forums, SEO/GEO and outreach, plus campaign budgets for fintech and payment companies. Available as CSV and JSON.
 
 Public price data for crypto marketing is scarce. Most agencies publish no rates at all, and the rates that are published are usually minimum project sizes, not per-channel costs. This repository is an attempt to put per-channel numbers in one place with a clear methodology, so founders can sanity-check quotes and analysts can cite something concrete.
 
@@ -41,12 +41,45 @@ Full data with notes: [`data/channel-benchmarks.csv`](data/channel-benchmarks.cs
 
 Data: [`data/budget-tiers.csv`](data/budget-tiers.csv) · [`.json`](data/budget-tiers.json)
 
+## FinTech & payments marketing budgets
+
+What a fintech marketing campaign costs at each stage, for payment gateways and processors, crypto and stablecoin payment companies, neobanks and card products, crypto wallets, cross-border payments, and KYC, AML, BaaS and Open Banking providers. The channel costs above apply to fintech campaigns too. This section adds the total budget per stage and the channels that usually work first for each type of company.
+
+| Stage | Duration | Budget (USD) | Goal |
+|---|---|---|---|
+| Market test | 3 days | 300 | Check how target clients react to the offer |
+| Positioning & first coverage | 20 days | 3,500 | Set the message for target clients and countries, publish the first media articles, add a tracking link to every channel |
+| Client acquisition | 30 – 45 days | 5,000 – 11,000 | Turn coverage into steady enquiries and sign-ups, reported by channel |
+| Authority & expansion | 45 – 60 days, then ongoing | 11,000 – 20,500 | Move budget into the channels that bring clients, add AI search visibility, enter new markets |
+
+| Company type | Who you need to reach | Channels that usually work first |
+|---|---|---|
+| Payment gateways and processors | Merchants and platforms | Industry media, comparison content, search |
+| Crypto and stablecoin payments | Businesses that accept or send digital currency | Crypto and fintech media |
+| Neobanks and card products | New users in target countries | SEO, media, native ads |
+| Crypto wallets | Active crypto users | Crypto media, X, Telegram, search |
+| Cross-border payments and remittance | People and businesses sending money abroad | Search, media, local-market content |
+| KYC, AML, BaaS and Open Banking | Compliance and product decision-makers | Expert articles, LinkedIn, direct email |
+
+What to expect from a fintech marketing strategy:
+
+- **Trust comes first.** Buyers check who holds the money and who issued the licence before they compare features, so independent media coverage usually comes before paid traffic and outreach.
+- **Paid ads have extra rules.** Crypto exchanges and software wallets need Google certification before they can advertise there.
+- **Timing.** Articles and native ads can bring visits within weeks. SEO usually takes several months. B2B deals follow the buyer's sales cycle, so the early metrics are qualified visits, enquiries and booked calls.
+- **AI search.** Buyers increasingly ask ChatGPT or Perplexity which provider to use. Companies with no independent sources about them get recommended less.
+
+How CryptoTrafficMarket runs these campaigns for payment companies, wallets, neobanks and KYC/AML providers: [FinTech & payments marketing](https://www.cryptotrafficmarket.com/focus-area/fintech-marketing/)
+
+Data: [`data/fintech-budget-stages.csv`](data/fintech-budget-stages.csv) · [`.json`](data/fintech-budget-stages.json) · [`data/fintech-company-types.csv`](data/fintech-company-types.csv) · [`.json`](data/fintech-company-types.json)
+
 ## Files
 
 ```
 data/
   channel-benchmarks.csv / .json   per-channel price ranges
   budget-tiers.csv / .json         total campaign budget stages
+  fintech-budget-stages.csv / .json  fintech and payments campaign budgets by stage
+  fintech-company-types.csv / .json  channel mix by type of fintech company
 scripts/
   build_json.py                    regenerates JSON from CSV and checks ranges
 METHODOLOGY.md                     how the numbers were set, what they exclude
