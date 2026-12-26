@@ -1,0 +1,38 @@
+[
+  {
+    "company_type": "Payment gateways and processors",
+    "who_to_reach": "Merchants and platforms",
+    "channels_that_usually_work_first": "Industry media; comparison content; search",
+    "early_metric": "Merchant enquiries and booked calls"
+  },
+  {
+    "company_type": "Crypto and stablecoin payments",
+    "who_to_reach": "Businesses that accept or send digital currency",
+    "channels_that_usually_work_first": "Crypto and fintech media",
+    "early_metric": "Merchant enquiries and booked calls"
+  },
+  {
+    "company_type": "Neobanks and card products",
+    "who_to_reach": "New users in target countries",
+    "channels_that_usually_work_first": "SEO; media; native ads",
+    "early_metric": "Sign-ups and active users"
+  },
+  {
+    "company_type": "Crypto wallets",
+    "who_to_reach": "Active crypto users",
+    "channels_that_usually_work_first": "Crypto media; X; Telegram; search",
+    "early_metric": "Sign-ups and active users"
+  },
+  {
+    "company_type": "Cross-border payments and remittance",
+    "who_to_reach": "People and businesses sending money abroad",
+    "channels_that_usually_work_first": "Search; media; local-market content",
+    "early_metric": "Sign-ups and enquiries"
+  },
+  {
+    "company_type": "KYC, AML, BaaS and Open Banking providers",
+    "who_to_reach": "Compliance and product decision-makers",
+    "channels_that_usually_work_first": "Expert articles; LinkedIn; direct email",
+    "early_metric": "Qualified enquiries and booked calls"
+  }
+]
