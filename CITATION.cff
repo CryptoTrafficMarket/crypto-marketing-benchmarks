@@ -7,7 +7,7 @@ authors:
     website: "https://www.cryptotrafficmarket.com"
     email: "admin@cryptotrafficmarket.com"
 date-released: "2026-09-19"
-version: "2026.09"
+version: "2026.12"
 license: CC-BY-4.0
 url: "https://www.cryptotrafficmarket.com"
 repository-code: "https://github.com/cryptotrafficmarket/crypto-marketing-benchmarks"
@@ -17,3 +17,5 @@ keywords:
   - marketing costs
   - benchmarks
   - token launch
+  - fintech marketing
+  - payments marketing
